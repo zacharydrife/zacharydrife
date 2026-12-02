@@ -77,11 +77,11 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 
 ## Outputs
 
-*Datasets, code, and reports. Each one is archived on Zenodo with a DOI.*
+*Datasets, code, and reports. Released versions are archived on Zenodo with a DOI.*
 
 | Title | Type | Year | DOI |
 | :---- | :--- | :--: | :-- |
-| _First release coming soon_ | — | — | — |
+| **Substance Use and Serious Mental Illness: A Narrative Review with Descriptive Analysis of Treatment Discharge Data** · [repo](https://github.com/zacharydrife/substance-use-smi-review) | Working paper | 2026 | <code>draft</code> · DOI on first release |
 
 <!--
 To add an output after a Zenodo release, replace the placeholder row with:

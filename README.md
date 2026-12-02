@@ -1,252 +1,174 @@
-<!---
-rifezacharyd/rifezacharyd is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<a id="top"></a>
 
 <div align="center">
 
-# Zachary D. Rife
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Zachary D. Rife — Behavioral Health Research" width="100%">
+</picture>
 
-### Accountant · Entrepreneur · Veteran · Volunteer
+<br/><br/>
 
-*Owner of an independent accounting practice and Advanced QuickBooks ProAdvisor, focused on accounting, accounting information systems and controls, as well as data analysis.*
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0002--1156--7064-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0002-1156-7064)
+[![Website](https://img.shields.io/badge/zacharyrife.com-0b1220?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://zacharyrife.com)
+[![Email](https://img.shields.io/badge/zdrife%40liberty.edu-0b1220?style=for-the-badge&logo=maildotru&logoColor=c084fc)](mailto:zdrife@liberty.edu)
 
-📍 Abingdon, Virginia &nbsp;·&nbsp; 🌐 <a href="https://zacharyrife.com">zacharyrife.com</a> &nbsp;·&nbsp; 📫 <a href="mailto:zdrife@liberty.edu">zdrife@liberty.edu</a>
-
-<br/>
-
-[![Blog](https://img.shields.io/badge/Blog-The%20Binary%20Journal-ae00ee?style=for-the-badge&logo=jekyll&logoColor=white)](https://rifezacharyd.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-rifezacharyd-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rifezacharyd)
-[![QuickBooks](https://img.shields.io/badge/QuickBooks-Advanced_ProAdvisor-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)](https://quickbooks.intuit.com/)
-[![Email](https://img.shields.io/badge/Email-zdrife%40liberty.edu-f70077?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zdrife@liberty.edu)
-[![Phone](https://img.shields.io/badge/Call-%2B1_276_696_5133-25D366?style=for-the-badge&logo=phone&logoColor=white)](tel:+12766965133)
+<a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/research-dark.svg"><img src="assets/nav/research-light.svg" alt="Research" height="40"></picture></a>
+<a href="#outputs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/outputs-dark.svg"><img src="assets/nav/outputs-light.svg" alt="Outputs" height="40"></picture></a>
+<a href="#methods"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/methods-dark.svg"><img src="assets/nav/methods-light.svg" alt="Methods" height="40"></picture></a>
+<a href="#education"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/education-dark.svg"><img src="assets/nav/education-light.svg" alt="Education" height="40"></picture></a>
+<a href="#service"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/service-dark.svg"><img src="assets/nav/service-light.svg" alt="Service" height="40"></picture></a>
+<a href="#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/contact-dark.svg"><img src="assets/nav/contact-light.svg" alt="Contact" height="40"></picture></a>
 
 </div>
 
----
-
-## 👋 About
-
-I'm an accountant at **Intuit, Inc.** and the owner of an independent accounting firm serving organizations in the Mid-Atlantic and South-Eastern Region. I hold various certifications including Intuit's **Advanced QuickBooks ProAdvisor** certification, Lean Six Sigma Green Belt, and ISC2 CC (Certified in Cybersecurity). My work centers on **accounting, accounting information systems and controls, as well as data analysis**.
-
-My professional path bridges accounting, data analysis, and business strategy. I'm pursuing a multi-degree academic track at **Liberty University** culminating in a PhD in Organization and Management with a concentration in Entrepreneurship.
-
-Before my career in accounting, I served as a Military Police Officer in the Virginia Army National Guard. In fact, I still serve my community as a volunteer firefighter with the [Hiltons VFD](https://hiltonsvfd.org/) and as the elected Club Secretary of the [Bristol Twin Cities Lions Club](https://bristollions.org/).
-
----
-
-## 🎯 Quick Navigation
-
-<table align="center">
-<tr>
-<td align="center" width="25%">
-
-[**💼 Experience**](#-experience)
-<br/><sub>Career & business</sub>
-
-</td>
-<td align="center" width="25%">
-
-[**🎓 Education**](#-education)
-<br/><sub>Academic roadmap</sub>
-
-</td>
-<td align="center" width="25%">
-
-[**🛠️ Skills**](#%EF%B8%8F-technical-skills)
-<br/><sub>Tools & domains</sub>
-
-</td>
-<td align="center" width="25%">
-
-[**🎖️ Service**](#%EF%B8%8F-public-service)
-<br/><sub>Community & military</sub>
-
-</td>
-</tr>
-</table>
-
----
-
-## 💼 Experience
-
-<details>
-<summary><b>🧾 Accountant — Intuit, Inc.</b> &nbsp;·&nbsp; <i>Click to expand</i></summary>
-
 <br/>
 
-Supporting small business clients with bookkeeping, reconciliation, and accounting workflows through the Intuit ecosystem. Day-to-day work spans accrual and cash-basis accounting, month-end close, and advising clients on QuickBooks Online.
+I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty University**. My research applies statistics to two areas: the outcomes of counseling theories, and population mental health data. I publish my work openly, and each project is archived on Zenodo with a DOI and linked to my [ORCID record](https://orcid.org/0009-0002-1156-7064).
+
+## Research
+
+**Interests**
+- Outcome evidence for counseling theories: Acceptance and Commitment Therapy (ACT), Solution-Focused Brief Therapy (SFBT), and Narrative Therapy
+- Serious mental illness (SMI): prevalence, treatment gaps, and risk factors, using national survey data
+- Quantitative methods: survey-weighted estimation, effect sizes, and meta-analysis
+
+<details>
+<summary><b>Projects in development</b> &nbsp;<code>3 planned</code></summary>
+<br/>
+
+| Project | Questions | Data | Status |
+| :------ | :-------- | :--- | :----- |
+| **Counseling Theories by the Numbers** | How large is the trial evidence for ACT, SFBT, and Narrative Therapy, and what effect sizes are reported? | ClinicalTrials.gov, published meta-analyses | <code>planned</code> |
+| **Serious Mental Illness & Population Data** | How does treatment receipt among adults with SMI vary by age, insurance, and rurality? How does substance use co-occur with SMI? | SAMHSA NSDUH public-use files | <code>planned</code> |
+| **Methods Notebook** | Plain-language write-ups of survey weights, odds ratios, confidence intervals, and attributable fractions | — | <code>planned</code> |
 
 </details>
 
 <details>
-<summary><b>🏢 Owner — Independent Accounting Practice</b> &nbsp;·&nbsp; <i>Click to expand</i></summary>
-
+<summary><b>Why this work matters</b> &nbsp;<code>3 figures</code></summary>
 <br/>
 
-Operate an independent accounting practice serving small businesses in the Tri-Cities region. Services span bookkeeping, accounting information systems setup and controls, QuickBooks implementation and cleanup, and data analysis engagements.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stat-smi-dark.svg">
+  <img src="assets/stat-smi-light.svg" alt="In 2025, 18.2 million U.S. adults (6.9%) had a serious mental illness; 67.7% received mental health treatment; 7.8 million also had a substance use disorder." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stat-cannabis-dark.svg">
+  <img src="assets/stat-cannabis-light.svg" alt="Compared with never-users, daily cannabis use carried 3.2 times the odds of psychotic disorder (95% CI 2.2–4.1), and daily high-potency use 4.8 times (95% CI 2.5–6.3)." width="100%">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stat-schizophrenia-dark.svg">
+  <img src="assets/stat-schizophrenia-light.svg" alt="In Denmark in 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder." width="100%">
+</picture>
+
+| Figure | Source |
+| :----- | :----- |
+| SMI prevalence, treatment, co-occurring SUD | SAMHSA, [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-html/2025-nsduh-annual-national.htm) |
+| Cannabis use and odds of psychotic disorder | Di Forti M, et al. [*Lancet Psychiatry*, 2019](https://doi.org/10.1016/S2215-0366(19)30048-3) |
+| Schizophrenia cases attributable to CUD | Hjorthøj C, et al. [*Psychological Medicine*, 2023](https://doi.org/10.1017/S0033291723000880) |
+
+> [!IMPORTANT]
+> These are observational findings. They show an association, not proof of causation. Attributable fractions assume causality, as both study teams state.
 
 </details>
 
-<details>
-<summary><b>🪖 Military Police Officer — VAARNG</b> &nbsp;·&nbsp; <i>January 2013 – January 2021</i></summary>
+## Outputs
 
-<br/>
+*Datasets, code, and reports. Each one is archived on Zenodo with a DOI.*
 
-Eight years of enlisted service with the Virginia Army National Guard, based in Manassas, VA. Roles emphasized operational discipline, security operations, and team leadership.
+| Title | Type | Year | DOI |
+| :---- | :--- | :--: | :-- |
+| _First release coming soon_ | — | — | — |
 
-</details>
+<!--
+To add an output after a Zenodo release, replace the placeholder row with:
+| **Title** · [repo](https://github.com/zacharydrife/REPO) | Dataset / Software / Report | 2027 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.NNNNNNN.svg)](https://doi.org/10.5281/zenodo.NNNNNNN) |
+-->
 
----
+## Methods
 
-## 🎓 Education
-
-> **Academic roadmap** — a full pathway from associate degree through doctorate, all at Liberty University.
+*Open, reproducible, and ethical by default.*
 
 ```mermaid
-graph LR
-    A[AA<br/>Psychology] --> B[BS<br/>Accounting &<br/>Data Analysis]
-    B --> C[MS<br/>Accounting,<br/>Financial Services]
-    C --> D[MBA<br/>Economics]
-    D --> E[PhD<br/>Organization & Management,<br/>Entrepreneurship]
-
-    style A fill:#1572B6,stroke:#fff,color:#fff
-    style B fill:#2E8B57,stroke:#fff,color:#fff
-    style C fill:#8B4513,stroke:#fff,color:#fff
-    style D fill:#4B0082,stroke:#fff,color:#fff
-    style E fill:#B8860B,stroke:#fff,color:#fff
+flowchart LR
+    Q([Research<br/>question]) --> D[(Public or<br/>de-identified data)]
+    D --> A{{Analysis<br/>R · Python}}
+    A --> R[Review &<br/>limitations]
+    R --> O([Release<br/>Zenodo DOI])
 ```
 
-| # | Degree | Program | Institution | Status | Date |
-| :- | :----- | :------ | :---------- | :----- | :--- |
-| 1 | **A.A.** | Psychology | Liberty University | 🎓 Graduated | Dec 2025 |
-| 2 | **B.S.** | Accounting & Data Analysis | Liberty University | 📚 Graduating | May 2027 |
-| 3 | **M.S.** | Accounting, Financial Services | Liberty University | 🚪 Matriculating | Aug 2027 |
-| 4 | **M.B.A.** | Economics | Liberty University | 🔭 Anticipated | Aug 2028 |
-| 5 | **Ph.D.** | Organization & Management, Entrepreneurship | Liberty University | 🔭 Anticipated | Aug 2029 |
+> [!NOTE]
+> **No protected health information.** I use only public datasets or properly de-identified data, and I suppress small cells in aggregate results. This work is research, not clinical advice.
 
----
-
-## 🏆 Professional Credentials
-
-<div align="center">
-
-| Credential | Status |
-| :--------- | :----- |
-| 📗 **Advanced QuickBooks ProAdvisor** | ✅ Certified |
-
-</div>
-
----
-
-## 🎖️ Public Service
-
-<table>
-<tr>
-<td width="33%" align="center">
-
-### 🦁
-**Bristol Twin Cities<br/>Lions Club**
-
-Elected **Club Secretary**
-<br/>*June 2024 – Present*
-
-</td>
-<td width="33%" align="center">
-
-### 🚒
-**Hiltons Volunteer<br/>Fire Department**
-
-**Volunteer Firefighter**
-<br/>*October 2024 – Present*
-
-</td>
-<td width="33%" align="center">
-
-### 🪖
-**Virginia Army<br/>National Guard**
-
-**Military Police Officer**
-<br/>*Jan 2013 – Jan 2021*
-
-</td>
-</tr>
-</table>
-
----
-
-## 🛠️ Technical Skills
-
-<div align="center">
-
-**Accounting & Finance**
-
-![Intuit Enterprise](https://img.shields.io/badge/Intuit_Enterprise-236CFF?style=for-the-badge&logo=intuit&logoColor=white)
-![QuickBooks](https://img.shields.io/badge/QuickBooks-2CA01C?style=for-the-badge&logo=quickbooks&logoColor=white)
-![TurboTax](https://img.shields.io/badge/TurboTax-D52B1E?style=for-the-badge&logo=intuit&logoColor=white)
-![Credit Karma](https://img.shields.io/badge/Credit_Karma-006B52?style=for-the-badge&logo=creditkarma&logoColor=white)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-FFE01B?style=for-the-badge&logo=mailchimp&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-**Data & Analytics**
-
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-0066CC?style=for-the-badge)
-![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=for-the-badge&logo=ibm&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Writing & Productivity**
-
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white)
-![Jekyll](https://img.shields.io/badge/Jekyll-CC0000?style=for-the-badge&logo=jekyll&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-**Domains of Focus**
-
-`Accounting` · `Accounting Information Systems` · `Internal Controls`
-`Data Analysis` · `Business Analytics` · `Applied Statistics`
-`Small Business Advisory` · `Entrepreneurship` · `Organizational Management`
-
----
-
-## 📊 GitHub at a Glance
-
-<div align="center">
-
-<img src="metrics/general.svg" />
-<img src="metrics/languages.svg" />
-
+<details>
+<summary><b>Study repository layout</b></summary>
 <br/>
 
-<img src="metrics/habits.svg" />
-<img src="metrics/calendar.svg" />
+```text
+study-repo/
+├── README.md       research question, summary, key findings
+├── CITATION.cff    how to cite (powers GitHub's "Cite this repository")
+├── data/           sources and provenance (never PHI)
+├── analysis/       reproducible R / Python code
+├── results/        figures and tables
+└── ETHICS.md       data handling, limitations, scope
+```
 
-</div>
+</details>
 
-<sub>Auto-updated every 6 hours via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
-
----
-
-## 🌍 Languages
-
-- 🇺🇸 **English** — Native speaker
-- 🇫🇷 **French**
-
----
-
-<div align="center">
-
-> *"As for the future, your task is not to foresee it, but to enable it."*
->
-> — **Antoine de Saint‑Exupéry**
-
+<details>
+<summary><b>Tools</b></summary>
 <br/>
 
-<sub>Thanks for stopping by. If any of this overlaps with what you're working on, my inbox is open.</sub>
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-0066CC?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-</div>
+</details>
+
+## Education
+
+| Degree | Program | Institution | Status |
+| :----- | :------ | :---------- | :----- |
+| **M.A.** | Clinical Mental Health Counseling | Liberty University | In progress |
+| **B.S.** | Psychology | Liberty University | Completed |
+| **A.A.** | Accounting | Liberty University | Completed |
+
+## Service
+
+| Role | Organization | Dates |
+| :--- | :----------- | :---- |
+| Club Secretary (elected) | [Bristol Twin Cities Lions Club](https://bristollions.org/) | Jun 2024 – Present |
+| Volunteer Firefighter | [Hiltons Volunteer Fire Department](https://hiltonsvfd.org/) | Oct 2024 – Present |
+| Military Police Officer | Virginia Army National Guard | Jan 2013 – Jan 2021 |
+
+## Contact
+
+I'm open to collaborating with researchers, clinicians, and counselor educators.
+
+- **Email:** [zdrife@liberty.edu](mailto:zdrife@liberty.edu)
+- **ORCID:** [0009-0002-1156-7064](https://orcid.org/0009-0002-1156-7064)
+- **Web:** [zacharyrife.com](https://zacharyrife.com)
+
+<details>
+<summary><b>GitHub activity</b></summary>
+<br/>
+
+<img src="metrics/general.svg" alt="GitHub activity summary"/>
+<img src="metrics/languages.svg" alt="Most used languages"/>
+
+</details>
+
+> [!CAUTION]
+> **In crisis?** In the U.S., call or text **988** to reach the Suicide & Crisis Lifeline.
+
+<p align="right"><a href="#top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/top-dark.svg"><img src="assets/nav/top-light.svg" alt="Back to top" height="32"></picture></a></p>

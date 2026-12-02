@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="can-t can-d">
+  <title id="can-t">Cannabis use and odds of psychotic disorder</title>
+  <desc id="can-d">Adjusted odds ratios versus never-users: daily use 3.2 (95% CI 2.2–4.1); daily high-potency use 4.8 (95% CI 2.5–6.3). Source: Di Forti et al., 2019.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="340" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    .fade { animation: fade .8s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    @keyframes fade { from { opacity: 0; } }
+
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="3" fill="url(#acc)"/>
+    <text class="mono" x="56" y="58" font-size="14" fill="#22d3ee">// cannabis use × first-episode psychosis</text>
+    <text class="sans" x="56" y="90" font-size="24" font-weight="700" fill="#f8fafc">Daily high-potency cannabis use: nearly 5× the odds of a psychotic disorder</text>
+    <line x1="400" y1="112" x2="400" y2="270" stroke="#253247"/><text class="sans" x="400" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">0×</text>
+    <line x1="500" y1="112" x2="500" y2="270" stroke="#253247"/><text class="sans" x="500" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">1×</text>
+    <line x1="600" y1="112" x2="600" y2="270" stroke="#253247"/><text class="sans" x="600" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">2×</text>
+    <line x1="700" y1="112" x2="700" y2="270" stroke="#253247"/><text class="sans" x="700" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">3×</text>
+    <line x1="800" y1="112" x2="800" y2="270" stroke="#253247"/><text class="sans" x="800" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">4×</text>
+    <line x1="900" y1="112" x2="900" y2="270" stroke="#253247"/><text class="sans" x="900" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">5×</text>
+    <line x1="1000" y1="112" x2="1000" y2="270" stroke="#253247"/><text class="sans" x="1000" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">6×</text>
+    <line x1="1100" y1="112" x2="1100" y2="270" stroke="#253247"/><text class="sans" x="1100" y="290" font-size="13" fill="#94a3b8" text-anchor="middle">7×</text>
+    <text class="sans" x="384" y="146" font-size="16" fill="#cbd5e1" text-anchor="end">Never used (reference)</text>
+    <rect class="grow" style="animation-delay:0.20s" x="400" y="128" width="100.0" height="26" rx="4" fill="#475569"/>
+    <text class="sans fade" style="animation-delay:1.50s" x="512.0" y="147" font-size="17" font-weight="700" fill="#f8fafc">1.0×</text>
+    <text class="sans" x="384" y="196" font-size="16" fill="#cbd5e1" text-anchor="end">Daily use</text>
+    <rect class="grow" style="animation-delay:0.45s" x="400" y="178" width="320.0" height="26" rx="4" fill="#0891b2"/>
+    <g class="fade" style="animation-delay:1.75s" stroke="#f8fafc" stroke-width="2"><line x1="620.0" y1="191" x2="810.0" y2="191"/><line x1="620.0" y1="184" x2="620.0" y2="198"/><line x1="810.0" y1="184" x2="810.0" y2="198"/></g>
+    <text class="sans fade" style="animation-delay:1.75s" x="822.0" y="197" font-size="17" font-weight="700" fill="#f8fafc">3.2×</text>
+    <text class="sans" x="384" y="246" font-size="16" fill="#cbd5e1" text-anchor="end">Daily use, high-potency (THC ≥ 10%)</text>
+    <rect class="grow" style="animation-delay:0.70s" x="400" y="228" width="480.0" height="26" rx="4" fill="#a855f7"/>
+    <g class="fade" style="animation-delay:2.00s" stroke="#f8fafc" stroke-width="2"><line x1="650.0" y1="241" x2="1030.0" y2="241"/><line x1="650.0" y1="234" x2="650.0" y2="248"/><line x1="1030.0" y1="234" x2="1030.0" y2="248"/></g>
+    <text class="sans fade" style="animation-delay:2.00s" x="1042.0" y="247" font-size="17" font-weight="700" fill="#f8fafc">4.8×</text>
+    <line x1="500" y1="106" x2="500" y2="272" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <text class="mono" x="56" y="312" font-size="12" fill="#64748b">source: Di Forti et al., 2019, Lancet Psychiatry · EU-GEI case-control, 901 cases / 1,237 controls, 11 sites</text>
+    <text class="mono" x="56" y="328" font-size="12" fill="#64748b">adjusted odds ratios vs. never-users · whiskers = 95% CI · association, not proof of causation</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#334155"/>
+</svg>

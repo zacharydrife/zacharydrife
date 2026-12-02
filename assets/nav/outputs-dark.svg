@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="121" height="40" viewBox="0 0 121 40" role="img" aria-label="Outputs">
+  <defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#c084fc"/></linearGradient></defs>
+  <rect x=".75" y=".75" width="119.5" height="38.5" rx="19.0" fill="#0b1220" stroke="#334155" stroke-width="1.5"/>
+  <text x="20" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="url(#acc)" font-weight="700">02</text>
+  <text x="44" y="25.5" font-family="ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f8fafc">Outputs</text>
+</svg>

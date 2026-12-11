@@ -81,6 +81,7 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 
 | Title | Type | Year | DOI |
 | :---- | :--- | :--: | :-- |
+| **Check-in Tracker: A Between-Session Daily Check-in Prototype for Counselors** · [repo](https://github.com/zacharydrife/checkin-tracker) · [live demo](https://zacharyrife.com/research/checkin-tracker/) | Software · proof of concept | 2026 | <code>demo</code> · fictional data, no DOI yet |
 | **Substance Use and Serious Mental Illness: A Narrative Review with Descriptive Analysis of Treatment Discharge Data** · [repo](https://github.com/zacharydrife/substance-use-smi-review) | Working paper | 2026 | <code>draft</code> · DOI on first release |
 
 <!--

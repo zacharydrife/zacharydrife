@@ -34,12 +34,11 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 - Quantitative methods: survey-weighted estimation, effect sizes, and meta-analysis
 
 <details>
-<summary><b>Projects in development</b> &nbsp;<code>3 planned</code></summary>
+<summary><b>Projects in development</b> &nbsp;<code>2 planned</code></summary>
 <br/>
 
 | Project | Questions | Data | Status |
 | :------ | :-------- | :--- | :----- |
-| **Counseling Theories by the Numbers** | How large is the trial evidence for ACT, SFBT, and Narrative Therapy, and what effect sizes are reported? | ClinicalTrials.gov, published meta-analyses | <code>planned</code> |
 | **Serious Mental Illness & Population Data** | How does treatment receipt among adults with SMI vary by age, insurance, and rurality? How does substance use co-occur with SMI? | SAMHSA NSDUH public-use files | <code>planned</code> |
 | **Methods Notebook** | Plain-language write-ups of survey weights, odds ratios, confidence intervals, and attributable fractions | — | <code>planned</code> |
 
@@ -80,6 +79,14 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 *Datasets, code, and reports. Released versions are archived on Zenodo with a DOI.*
 
 <table>
+<tr>
+<td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/paper-dark.svg"><img src="assets/outputs/paper-light.svg" width="56" height="56" alt="Working paper"></picture></td>
+<td valign="top">
+<b><a href="https://zacharyrife.com/research/history-of-counseling-theories/">History of Counseling Theories: Roots, Reach, and Current Evidence</a></b><br>
+<sub>Working paper · 2026 · <code>draft</code> DOI on first release</sub><br>
+<a href="https://zacharyrife.com/research/history-of-counseling-theories/">Read the study</a> · <a href="https://github.com/zacharydrife/history-of-counseling-theories">Repository</a>
+</td>
+</tr>
 <tr>
 <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/software-dark.svg"><img src="assets/outputs/software-light.svg" width="56" height="56" alt="Software"></picture></td>
 <td valign="top">

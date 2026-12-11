@@ -50,24 +50,28 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stat-smi-dark.svg">
-  <img src="assets/stat-smi-light.svg" alt="In 2025, 18.2 million U.S. adults (6.9%) had a serious mental illness; 67.7% received mental health treatment; 7.8 million also had a substance use disorder." width="100%">
+  <img src="assets/stat-smi-light.svg" alt="In 2025, 18.2 million U.S. adults (6.9%) had a serious mental illness; 67.7% received mental health treatment; 7.8 million also had a substance use disorder (Substance Abuse and Mental Health Services Administration [SAMHSA], 2026)." width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stat-cannabis-dark.svg">
-  <img src="assets/stat-cannabis-light.svg" alt="Compared with never-users, daily cannabis use carried 3.2 times the odds of psychotic disorder (95% CI 2.2–4.1), and daily high-potency use 4.8 times (95% CI 2.5–6.3)." width="100%">
+  <img src="assets/stat-cannabis-light.svg" alt="Compared with never-users, daily cannabis use carried 3.2 times the odds of psychotic disorder (95% CI 2.2–4.1), and daily high-potency use 4.8 times (95% CI 2.5–6.3) (Di Forti et al., 2019)." width="100%">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stat-schizophrenia-dark.svg">
-  <img src="assets/stat-schizophrenia-light.svg" alt="In Denmark in 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder." width="100%">
+  <img src="assets/stat-schizophrenia-light.svg" alt="In Denmark in 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder (Hjorthøj et al., 2023)." width="100%">
 </picture>
 
-| Figure | Source |
-| :----- | :----- |
-| SMI prevalence, treatment, co-occurring SUD | SAMHSA, [2025 National Survey on Drug Use and Health](https://www.samhsa.gov/data/sites/default/files/reports/rpt57150/2025-nsduh-annual-national-html/2025-nsduh-annual-national.htm) |
-| Cannabis use and odds of psychotic disorder | Di Forti M, et al. [*Lancet Psychiatry*, 2019](https://doi.org/10.1016/S2215-0366(19)30048-3) |
-| Schizophrenia cases attributable to CUD | Hjorthøj C, et al. [*Psychological Medicine*, 2023](https://doi.org/10.1017/S0033291723000880) |
+<sub>Sources: SAMHSA (2026); Di Forti et al. (2019); Hjorthøj et al. (2023).</sub>
+
+**References**
+
+Di Forti, M., Quattrone, D., Freeman, T. P., Tripoli, G., Gayer-Anderson, C., Quigley, H., Rodriguez, V., Jongsma, H. E., Ferraro, L., La Cascia, C., La Barbera, D., Tarricone, I., Berardi, D., Szöke, A., Arango, C., Tortelli, A., Velthorst, E., Bernardo, M., Del-Ben, C. M., … EU-GEI WP2 Group. (2019). The contribution of cannabis use to variation in the incidence of psychotic disorder across Europe (EU-GEI): A multicentre case-control study. *The Lancet Psychiatry*, *6*(5), 427–436. <https://doi.org/10.1016/S2215-0366(19)30048-3>
+
+Hjorthøj, C., Compton, W., Starzer, M., Nordholm, D., Einstein, E., Erlangsen, A., Nordentoft, M., Volkow, N. D., & Han, B. (2023). Association between cannabis use disorder and schizophrenia stronger in young males than in females. *Psychological Medicine*, *53*(15), 7322–7328. <https://doi.org/10.1017/S0033291723000880>
+
+Substance Abuse and Mental Health Services Administration. (2026). *Key substance use and mental health indicators in the United States: Results from the 2025 National Survey on Drug Use and Health* (HHS Publication No. PEP26-07-010, NSDUH Series H-61). <https://www.samhsa.gov/data/report/2025-nsduh-annual-national-report>
 
 > [!IMPORTANT]
 > These are observational findings. They show an association, not proof of causation. Attributable fractions assume causality, as both study teams state.

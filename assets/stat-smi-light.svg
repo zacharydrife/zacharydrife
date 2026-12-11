@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="smi-t smi-d">
   <title id="smi-t">Serious mental illness among U.S. adults, 2025</title>
-  <desc id="smi-d">18.2 million adults (6.9%) had a serious mental illness in 2025; 67.7% received mental health treatment; 7.8 million also had a substance use disorder. Source: SAMHSA 2025 NSDUH.</desc>
+  <desc id="smi-d">18.2 million adults (6.9%) had a serious mental illness in 2025; 67.7% received mental health treatment; 7.8 million also had a substance use disorder. Source: SAMHSA (2026), 2025 National Survey on Drug Use and Health.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
@@ -130,7 +130,7 @@
     <circle cx="1092" cy="286" r="8" fill="#e2e8f0"/>
     <circle cx="1116" cy="286" r="8" fill="#e2e8f0"/>
     <text class="sans" x="1008" y="322" font-size="14" fill="#475569" text-anchor="middle">≈ 7 in every 100 adults</text>
-    <text class="mono" x="56" y="316" font-size="12" fill="#64748b">source: SAMHSA, 2025 National Survey on Drug Use and Health</text>
+    <text class="mono" x="56" y="316" font-size="12" fill="#64748b">source: SAMHSA (2026) · 2025 National Survey on Drug Use and Health</text>
   </g>
   <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#cbd5e1"/>
 </svg>

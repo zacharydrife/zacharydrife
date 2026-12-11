@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="can-t can-d">
   <title id="can-t">Cannabis use and odds of psychotic disorder</title>
-  <desc id="can-d">Adjusted odds ratios versus never-users: daily use 3.2 (95% CI 2.2–4.1); daily high-potency use 4.8 (95% CI 2.5–6.3). Source: Di Forti et al., 2019.</desc>
+  <desc id="can-d">Adjusted odds ratios versus never-users: daily use 3.2 (95% CI 2.2–4.1); daily high-potency use 4.8 (95% CI 2.5–6.3). Source: Di Forti et al. (2019).</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
@@ -41,7 +41,7 @@
     <g class="fade" style="animation-delay:2.00s" stroke="#0f172a" stroke-width="2"><line x1="650.0" y1="241" x2="1030.0" y2="241"/><line x1="650.0" y1="234" x2="650.0" y2="248"/><line x1="1030.0" y1="234" x2="1030.0" y2="248"/></g>
     <text class="sans fade" style="animation-delay:2.00s" x="1042.0" y="247" font-size="17" font-weight="700" fill="#0f172a">4.8×</text>
     <line x1="500" y1="106" x2="500" y2="272" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 4"/>
-    <text class="mono" x="56" y="312" font-size="12" fill="#64748b">source: Di Forti et al., 2019, Lancet Psychiatry · EU-GEI case-control, 901 cases / 1,237 controls, 11 sites</text>
+    <text class="mono" x="56" y="312" font-size="12" fill="#64748b">source: Di Forti et al. (2019) · EU-GEI case-control, 901 cases / 1,237 controls, 11 sites</text>
     <text class="mono" x="56" y="328" font-size="12" fill="#64748b">adjusted odds ratios vs. never-users · whiskers = 95% CI · association, not proof of causation</text>
   </g>
   <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#cbd5e1"/>

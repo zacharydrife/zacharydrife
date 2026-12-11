@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="scz-t scz-d">
   <title id="scz-t">Schizophrenia cases attributable to cannabis use disorder, Denmark</title>
-  <desc id="scz-d">In 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder. Source: Hjorthøj et al., 2023.</desc>
+  <desc id="scz-d">In 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder. Source: Hjorthøj et al. (2023).</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b16"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
     <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#c084fc"/></linearGradient>
@@ -37,7 +37,7 @@
     <text class="sans fade" style="animation-delay:1.8s" x="840" y="208" font-size="64" font-weight="700" fill="#f8fafc">≈ 1 in 5</text>
     <text class="sans fade" style="animation-delay:2.1s" x="842" y="240" font-size="16" fill="#cbd5e1">schizophrenia cases among young men</text>
     <text class="sans fade" style="animation-delay:2.1s" x="842" y="262" font-size="16" fill="#cbd5e1">might be prevented by averting CUD*</text>
-    <text class="mono" x="56" y="322" font-size="12" fill="#64748b">source: Hjorthøj et al., 2023, Psychological Medicine · *assuming causality, as the authors state</text>
+    <text class="mono" x="56" y="322" font-size="12" fill="#64748b">source: Hjorthøj et al. (2023) · *assuming causality, as the authors state</text>
   </g>
   <rect x=".5" y=".5" width="1199" height="339" rx="18" fill="none" stroke="#334155"/>
 </svg>

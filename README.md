@@ -79,7 +79,7 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 
 *Datasets, code, and reports. Released versions are archived on Zenodo with a DOI.*
 
-<table width="100%">
+<table>
 <tr>
 <td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/software-dark.svg"><img src="assets/outputs/software-light.svg" width="56" height="56" alt="Software"></picture></td>
 <td valign="top">

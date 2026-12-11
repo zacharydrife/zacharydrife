@@ -228,14 +228,45 @@ def top_pill(t):
 '''
 
 
+# ── Output icons (one tile per kind of output, used in the README Outputs list) ──
+OUTPUT_GLYPHS = {
+    # Working paper: a page with a folded corner, text lines, and a small bar chart.
+    "paper": '<path d="M22 14h15l9 9v27a2 2 0 0 1-2 2H22a2 2 0 0 1-2-2V16a2 2 0 0 1 2-2z"/><path d="M37 14v9h9"/>'
+             '<path d="M25 29h13M25 34h16"/><path d="M27 47v-5M32 47v-8M37 47v-3M42 47v-6"/>',
+    # Software: a calendar with a check, matching the Check-in Tracker mark.
+    "software": '<rect x="17" y="19" width="30" height="27" rx="4"/><path d="M17 27h30M24 15v7M40 15v7"/>'
+                '<path d="M25 37l4.5 4.5L39 32"/>',
+    # Dataset: a stacked cylinder.
+    "dataset": '<ellipse cx="32" cy="19" rx="13" ry="5"/><path d="M19 19v26c0 2.8 5.8 5 13 5s13-2.2 13-5V19"/>'
+               '<path d="M19 28c0 2.8 5.8 5 13 5s13-2.2 13-5M19 37c0 2.8 5.8 5 13 5s13-2.2 13-5"/>',
+}
+OUTPUT_LABELS = {"paper": "Working paper", "software": "Software", "dataset": "Dataset"}
+
+
+def output_icon(t, kind):
+    a0, a1, a2 = t["acc"]
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="{OUTPUT_LABELS[kind]}">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{t["bg0"]}"/><stop offset="1" stop-color="{t["bg1"]}"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{a0}"/><stop offset=".5" stop-color="{a1}"/><stop offset="1" stop-color="{a2}"/></linearGradient>
+  </defs>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="15" fill="url(#bg)" stroke="{t["border"]}" stroke-width="1.5"/>
+  <g fill="none" stroke="url(#acc)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">{OUTPUT_GLYPHS[kind]}</g>
+</svg>
+'''
+
+
 def main():
     (ROOT / "nav").mkdir(exist_ok=True)
+    (ROOT / "outputs").mkdir(exist_ok=True)
     for mode, t in THEMES.items():
         for name, fn in (("header", header), ("stat-smi", stat_smi), ("stat-cannabis", stat_cannabis), ("stat-schizophrenia", stat_scz)):
             (ROOT / f"{name}-{mode}.svg").write_text(fn(t))
         for slug, label, num in NAV:
             (ROOT / "nav" / f"{slug}-{mode}.svg").write_text(pill(t, label, num))
         (ROOT / "nav" / f"top-{mode}.svg").write_text(top_pill(t))
+        for kind in OUTPUT_GLYPHS:
+            (ROOT / "outputs" / f"{kind}-{mode}.svg").write_text(output_icon(t, kind))
     print("built", len(list(ROOT.rglob("*.svg"))), "svgs")
 
 

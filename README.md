@@ -79,14 +79,36 @@ I'm a graduate student in **Clinical Mental Health Counseling** at **Liberty Uni
 
 *Datasets, code, and reports. Released versions are archived on Zenodo with a DOI.*
 
-| Title | Type | Year | DOI |
-| :---- | :--- | :--: | :-- |
-| **Check-in Tracker: A Between-Session Daily Check-in Prototype for Counselors** · [repo](https://github.com/zacharydrife/checkin-tracker) · [live demo](https://zacharyrife.com/research/checkin-tracker/) | Software · proof of concept | 2026 | <code>demo</code> · fictional data, no DOI yet |
-| **Substance Use and Serious Mental Illness: A Narrative Review with Descriptive Analysis of Treatment Discharge Data** · [repo](https://github.com/zacharydrife/substance-use-smi-review) | Working paper | 2026 | <code>draft</code> · DOI on first release |
+<table>
+<tr>
+<td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/software-dark.svg"><img src="assets/outputs/software-light.svg" width="56" height="56" alt="Software"></picture></td>
+<td valign="top">
+<b><a href="https://zacharyrife.com/research/checkin-tracker/">Check-in Tracker: A Between-Session Daily Check-in Prototype for Counselors</a></b><br>
+<sub>Software · proof of concept · 2026 · <code>demo</code> fictional data, no DOI yet</sub><br>
+<a href="https://zacharyrife.com/checkin-tracker/">Live demo</a> · <a href="https://github.com/zacharydrife/checkin-tracker">Repository</a>
+</td>
+</tr>
+<tr>
+<td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/paper-dark.svg"><img src="assets/outputs/paper-light.svg" width="56" height="56" alt="Working paper"></picture></td>
+<td valign="top">
+<b><a href="https://zacharyrife.com/research/substance-use-smi-review/">Substance Use and Serious Mental Illness: A Narrative Review with Descriptive Analysis of Treatment Discharge Data</a></b><br>
+<sub>Working paper · 2026 · <code>draft</code> DOI on first release</sub><br>
+<a href="https://zacharyrife.com/research/substance-use-smi-review/">Read the study</a> · <a href="https://github.com/zacharydrife/substance-use-smi-review">Repository</a>
+</td>
+</tr>
+</table>
 
 <!--
-To add an output after a Zenodo release, replace the placeholder row with:
-| **Title** · [repo](https://github.com/zacharydrife/REPO) | Dataset / Software / Report | 2027 | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.NNNNNNN.svg)](https://doi.org/10.5281/zenodo.NNNNNNN) |
+Add an output as another row. Icon kinds (built by assets/build.py): paper, software, dataset.
+After a Zenodo release, swap the status <code> for the DOI badge:
+<tr>
+<td width="76" align="center" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/outputs/KIND-dark.svg"><img src="assets/outputs/KIND-light.svg" width="56" height="56" alt="KIND"></picture></td>
+<td valign="top">
+<b><a href="URL">Title</a></b><br>
+<sub>Dataset / Software / Working paper · 2027 · <a href="https://doi.org/10.5281/zenodo.NNNNNNN"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.NNNNNNN.svg" alt="DOI"></a></sub><br>
+<a href="URL">Open</a> · <a href="https://github.com/zacharydrife/REPO">Repository</a>
+</td>
+</tr>
 -->
 
 ## Methods

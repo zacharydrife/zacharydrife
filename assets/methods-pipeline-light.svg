@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="pipe-t pipe-d">
+  <title id="pipe-t">Research workflow</title>
+  <desc id="pipe-d">Five steps in order. 01 Question: Stated before touching the data; 02 Data: Public or de-identified only; 03 Analysis: Reproducible code in R and Python; 04 Review: Limitations and small cells checked; 05 Release: Archived on Zenodo with a citable DOI.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1f5f9"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset=".5" stop-color="#6366f1"/><stop offset="1" stop-color="#9333ea"/></linearGradient>
+    <clipPath id="clip"><rect width="1200" height="236" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: ui-sans-serif, -apple-system, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .grow { transform-box: fill-box; transform-origin: left center; animation: grow 1.4s cubic-bezier(.2,.7,.2,1) both; }
+    .fade { animation: fade .8s ease-out both; }
+    @keyframes grow { from { transform: scaleX(0); } }
+    @keyframes fade { from { opacity: 0; } }
+    .flow { stroke-width: 2; stroke-dasharray: 4 5; animation: flow 1.6s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -18; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="236" fill="url(#bg)"/>
+    <g class="fade" style="animation-delay:0.00s">
+      <rect x="32.0" y="30" width="192.0" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text class="mono" x="52.0" y="64" font-size="13" font-weight="700" fill="url(#acc)">01</text>
+      <g transform="translate(168.0 46)" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="14"/><path d="M13.5 14a4.6 4.6 0 0 1 9 1.2c0 3-4.5 3.6-4.5 6.3"/><path d="M18 26.5v.1"/></g>
+      <text class="sans" x="52.0" y="122" font-size="21" font-weight="700" fill="#0f172a">Question</text>
+      <text class="sans" x="52.0" y="152" font-size="14" fill="#475569">Stated before</text>
+      <text class="sans" x="52.0" y="172" font-size="14" fill="#475569">touching the data</text>
+    </g>
+    <line class="flow" stroke="#6366f1" x1="232.0" y1="118.0" x2="256.0" y2="118.0"/><path d="M254.0 113.0 L260.0 118.0 L254.0 123.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="fade" style="animation-delay:0.12s">
+      <rect x="268.0" y="30" width="192.0" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text class="mono" x="288.0" y="64" font-size="13" font-weight="700" fill="url(#acc)">02</text>
+      <g transform="translate(404.0 46)" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="18" cy="9" rx="12" ry="4.5"/><path d="M6 9v18c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5V9"/><path d="M6 18c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5"/></g>
+      <text class="sans" x="288.0" y="122" font-size="21" font-weight="700" fill="#0f172a">Data</text>
+      <text class="sans" x="288.0" y="152" font-size="14" fill="#475569">Public or</text>
+      <text class="sans" x="288.0" y="172" font-size="14" fill="#475569">de-identified only</text>
+    </g>
+    <line class="flow" stroke="#6366f1" x1="468.0" y1="118.0" x2="492.0" y2="118.0"/><path d="M490.0 113.0 L496.0 118.0 L490.0 123.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="fade" style="animation-delay:0.24s">
+      <rect x="504.0" y="30" width="192.0" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text class="mono" x="524.0" y="64" font-size="13" font-weight="700" fill="url(#acc)">03</text>
+      <g transform="translate(640.0 46)" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 10l-8 8 8 8M25 10l8 8-8 8"/><path d="M21 6l-6 24"/></g>
+      <text class="sans" x="524.0" y="122" font-size="21" font-weight="700" fill="#0f172a">Analysis</text>
+      <text class="sans" x="524.0" y="152" font-size="14" fill="#475569">Reproducible code</text>
+      <text class="sans" x="524.0" y="172" font-size="14" fill="#475569">in R and Python</text>
+    </g>
+    <line class="flow" stroke="#6366f1" x1="704.0" y1="118.0" x2="728.0" y2="118.0"/><path d="M726.0 113.0 L732.0 118.0 L726.0 123.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="fade" style="animation-delay:0.36s">
+      <rect x="740.0" y="30" width="192.0" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text class="mono" x="760.0" y="64" font-size="13" font-weight="700" fill="url(#acc)">04</text>
+      <g transform="translate(876.0 46)" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="15.5" cy="15.5" r="10.5"/><path d="M23.5 23.5L32 32"/><path d="M11 15.5l3.2 3.2 6-6"/></g>
+      <text class="sans" x="760.0" y="122" font-size="21" font-weight="700" fill="#0f172a">Review</text>
+      <text class="sans" x="760.0" y="152" font-size="14" fill="#475569">Limitations and</text>
+      <text class="sans" x="760.0" y="172" font-size="14" fill="#475569">small cells checked</text>
+    </g>
+    <line class="flow" stroke="#6366f1" x1="940.0" y1="118.0" x2="964.0" y2="118.0"/><path d="M962.0 113.0 L968.0 118.0 L962.0 123.0" fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <g class="fade" style="animation-delay:0.48s">
+      <rect x="976.0" y="30" width="192.0" height="176" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+      <text class="mono" x="996.0" y="64" font-size="13" font-weight="700" fill="url(#acc)">05</text>
+      <g transform="translate(1112.0 46)" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 23V5M11 12l7-7 7 7"/><path d="M5 22v6a3 3 0 0 0 3 3h20a3 3 0 0 0 3-3v-6"/></g>
+      <text class="sans" x="996.0" y="122" font-size="21" font-weight="700" fill="#0f172a">Release</text>
+      <text class="sans" x="996.0" y="152" font-size="14" fill="#475569">Archived on Zenodo</text>
+      <text class="sans" x="996.0" y="172" font-size="14" fill="#475569">with a citable DOI</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="235" rx="18" fill="none" stroke="#cbd5e1"/>
+</svg>

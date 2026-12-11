@@ -228,6 +228,50 @@ def top_pill(t):
 '''
 
 
+# ── Methods pipeline (replaces the Mermaid flowchart) ────────────────────────
+PIPELINE = [
+    ("01", "Question", ("Stated before", "touching the data"),
+     '<circle cx="18" cy="18" r="14"/><path d="M13.5 14a4.6 4.6 0 0 1 9 1.2c0 3-4.5 3.6-4.5 6.3"/><path d="M18 26.5v.1"/>'),
+    ("02", "Data", ("Public or", "de-identified only"),
+     '<ellipse cx="18" cy="9" rx="12" ry="4.5"/><path d="M6 9v18c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5V9"/>'
+     '<path d="M6 18c0 2.5 5.4 4.5 12 4.5s12-2 12-4.5"/>'),
+    ("03", "Analysis", ("Reproducible code", "in R and Python"),
+     '<path d="M11 10l-8 8 8 8M25 10l8 8-8 8"/><path d="M21 6l-6 24"/>'),
+    ("04", "Review", ("Limitations and", "small cells checked"),
+     '<circle cx="15.5" cy="15.5" r="10.5"/><path d="M23.5 23.5L32 32"/><path d="M11 15.5l3.2 3.2 6-6"/>'),
+    ("05", "Release", ("Archived on Zenodo", "with a citable DOI"),
+     '<path d="M18 23V5M11 12l7-7 7 7"/><path d="M5 22v6a3 3 0 0 0 3 3h20a3 3 0 0 0 3-3v-6"/>'),
+]
+
+
+def pipeline(t):
+    W, H, m, gap = 1200, 236, 32, 44
+    cw = (W - 2 * m - gap * (len(PIPELINE) - 1)) / len(PIPELINE)
+    ch, cy = 176, 30
+    parts = []
+    for i, (num, title, sub, glyph) in enumerate(PIPELINE):
+        x = m + i * (cw + gap)
+        parts.append(f'''    <g class="fade" style="animation-delay:{i * .12:.2f}s">
+      <rect x="{x:.1f}" y="{cy}" width="{cw:.1f}" height="{ch}" rx="14" fill="{t["pill"]}" stroke="{t["border"]}"/>
+      <text class="mono" x="{x + 20:.1f}" y="{cy + 34}" font-size="13" font-weight="700" fill="url(#acc)">{num}</text>
+      <g transform="translate({x + cw - 56:.1f} {cy + 16})" fill="none" stroke="url(#acc)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">{glyph}</g>
+      <text class="sans" x="{x + 20:.1f}" y="{cy + 92}" font-size="21" font-weight="700" fill="{t["ink"]}">{title}</text>
+      <text class="sans" x="{x + 20:.1f}" y="{cy + 122}" font-size="14" fill="{t["muted"]}">{sub[0]}</text>
+      <text class="sans" x="{x + 20:.1f}" y="{cy + 142}" font-size="14" fill="{t["muted"]}">{sub[1]}</text>
+    </g>''')
+        if i < len(PIPELINE) - 1:
+            ax, ay = x + cw + 8, cy + ch / 2
+            tip = ax + gap - 16
+            # Solid stroke: a bounding-box gradient on a zero-height line renders nothing.
+            parts.append(f'    <line class="flow" stroke="{t["acc"][1]}" x1="{ax:.1f}" y1="{ay}" x2="{tip - 4:.1f}" y2="{ay}"/>'
+                         f'<path d="M{tip - 6:.1f} {ay - 5} L{tip:.1f} {ay} L{tip - 6:.1f} {ay + 5}" fill="none" '
+                         f'stroke="{t["acc"][1]}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>')
+    css = ("    .flow { stroke-width: 2; stroke-dasharray: 4 5; animation: flow 1.6s linear infinite; }\n"
+           "    @keyframes flow { to { stroke-dashoffset: -18; } }")
+    steps = "; ".join(f"{n} {ti}: {a} {b}" for n, ti, (a, b), _ in PIPELINE)
+    return shell(t, W, H, "pipe", "Research workflow", f"Five steps in order. {steps}.", "\n".join(parts), css)
+
+
 # ── Output icons (one tile per kind of output, used in the README Outputs list) ──
 OUTPUT_GLYPHS = {
     # Working paper: a page with a folded corner, text lines, and a small bar chart.
@@ -260,7 +304,8 @@ def main():
     (ROOT / "nav").mkdir(exist_ok=True)
     (ROOT / "outputs").mkdir(exist_ok=True)
     for mode, t in THEMES.items():
-        for name, fn in (("header", header), ("stat-smi", stat_smi), ("stat-cannabis", stat_cannabis), ("stat-schizophrenia", stat_scz)):
+        for name, fn in (("header", header), ("stat-smi", stat_smi), ("stat-cannabis", stat_cannabis), ("stat-schizophrenia", stat_scz),
+                         ("methods-pipeline", pipeline)):
             (ROOT / f"{name}-{mode}.svg").write_text(fn(t))
         for slug, label, num in NAV:
             (ROOT / "nav" / f"{slug}-{mode}.svg").write_text(pill(t, label, num))

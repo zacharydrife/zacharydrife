@@ -115,13 +115,10 @@ After a Zenodo release, swap the status <code> for the DOI badge:
 
 *Open, reproducible, and ethical by default.*
 
-```mermaid
-flowchart LR
-    Q([Research<br/>question]) --> D[(Public or<br/>de-identified data)]
-    D --> A{{Analysis<br/>R · Python}}
-    A --> R[Review &<br/>limitations]
-    R --> O([Release<br/>Zenodo DOI])
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/methods-pipeline-dark.svg">
+  <img alt="Research workflow in five steps: 01 Question, stated before touching the data; 02 Data, public or de-identified only; 03 Analysis, reproducible code in R and Python; 04 Review, limitations and small cells checked; 05 Release, archived on Zenodo with a citable DOI." src="assets/methods-pipeline-light.svg" width="100%">
+</picture>
 
 > [!NOTE]
 > **No protected health information.** I use only public datasets or properly de-identified data, and I suppress small cells in aggregate results. This work is research, not clinical advice.

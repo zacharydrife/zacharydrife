@@ -3,7 +3,9 @@
     python3 assets/build.py
 
 Design rules:
-- Every statistic is copied verbatim from its primary source (see README "Sources").
+- Every statistic is copied verbatim from its primary source (see the APA 7
+  "References" list in the README's "Why this work matters" block). Card source
+  lines use the short author-date form of those entries, e.g. "SAMHSA (2026)".
 - Base styles are the FINAL state; keyframes animate *from* the start state, so
   reduced-motion viewers (animation: none) still see the complete chart.
 - Data colors were checked with a CVD/contrast validator against each surface.
@@ -137,11 +139,11 @@ def stat_smi(t):
     <text class="sans fade" style="animation-delay:1.4s" x="56" y="266" font-size="15" fill="{t["muted"]}">32.3% did not receive treatment · about 2 in 5 (7.8M) also had a substance use disorder</text>
 {chr(10).join(dots)}
     <text class="sans" x="1008" y="322" font-size="14" fill="{t["muted"]}" text-anchor="middle">≈ 7 in every 100 adults</text>
-    <text class="mono" x="56" y="316" font-size="12" fill="{t["faint"]}">source: SAMHSA, 2025 National Survey on Drug Use and Health</text>'''
+    <text class="mono" x="56" y="316" font-size="12" fill="{t["faint"]}">source: SAMHSA (2026) · 2025 National Survey on Drug Use and Health</text>'''
     css = """    .lit { animation: pop .5s ease-out both; }
     @keyframes pop { from { opacity: 0; r: 2; } }"""
     return shell(t, CW, CH, "smi", "Serious mental illness among U.S. adults, 2025",
-                 "18.2 million adults (6.9%) had a serious mental illness in 2025; 67.7% received mental health treatment; 7.8 million also had a substance use disorder. Source: SAMHSA 2025 NSDUH.",
+                 "18.2 million adults (6.9%) had a serious mental illness in 2025; 67.7% received mental health treatment; 7.8 million also had a substance use disorder. Source: SAMHSA (2026), 2025 National Survey on Drug Use and Health.",
                  body, css)
 
 
@@ -168,10 +170,10 @@ def stat_cannabis(t):
     body = f'''{kicker(t, "// cannabis use × first-episode psychosis")}
     <text class="sans" x="56" y="90" font-size="24" font-weight="700" fill="{t["ink"]}">Daily high-potency cannabis use: nearly 5× the odds of a psychotic disorder</text>
 {chr(10).join(p)}
-    <text class="mono" x="56" y="312" font-size="12" fill="{t["faint"]}">source: Di Forti et al., 2019, Lancet Psychiatry · EU-GEI case-control, 901 cases / 1,237 controls, 11 sites</text>
+    <text class="mono" x="56" y="312" font-size="12" fill="{t["faint"]}">source: Di Forti et al. (2019) · EU-GEI case-control, 901 cases / 1,237 controls, 11 sites</text>
     <text class="mono" x="56" y="328" font-size="12" fill="{t["faint"]}">adjusted odds ratios vs. never-users · whiskers = 95% CI · association, not proof of causation</text>'''
     return shell(t, CW, CH, "can", "Cannabis use and odds of psychotic disorder",
-                 "Adjusted odds ratios versus never-users: daily use 3.2 (95% CI 2.2–4.1); daily high-potency use 4.8 (95% CI 2.5–6.3). Source: Di Forti et al., 2019.",
+                 "Adjusted odds ratios versus never-users: daily use 3.2 (95% CI 2.2–4.1); daily high-potency use 4.8 (95% CI 2.5–6.3). Source: Di Forti et al. (2019).",
                  body)
 
 
@@ -195,9 +197,9 @@ def stat_scz(t):
     <text class="sans fade" style="animation-delay:1.8s" x="840" y="208" font-size="64" font-weight="700" fill="{t["ink"]}">≈ 1 in 5</text>
     <text class="sans fade" style="animation-delay:2.1s" x="842" y="240" font-size="16" fill="{t["ink2"]}">schizophrenia cases among young men</text>
     <text class="sans fade" style="animation-delay:2.1s" x="842" y="262" font-size="16" fill="{t["ink2"]}">might be prevented by averting CUD*</text>
-    <text class="mono" x="56" y="322" font-size="12" fill="{t["faint"]}">source: Hjorthøj et al., 2023, Psychological Medicine · *assuming causality, as the authors state</text>'''
+    <text class="mono" x="56" y="322" font-size="12" fill="{t["faint"]}">source: Hjorthøj et al. (2023) · *assuming causality, as the authors state</text>'''
     return shell(t, CW, CH, "scz", "Schizophrenia cases attributable to cannabis use disorder, Denmark",
-                 "In 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder. Source: Hjorthøj et al., 2023.",
+                 "In 2021, 15% of schizophrenia cases among males and about 4% among females were attributable to cannabis use disorder. Source: Hjorthøj et al. (2023).",
                  body)
 
 

@@ -13,6 +13,21 @@
 [![Website](https://img.shields.io/badge/zacharyrife.com-0b1220?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://zacharyrife.com)
 [![Email](https://img.shields.io/badge/zdrife%40liberty.edu-0b1220?style=for-the-badge&logo=maildotru&logoColor=c084fc)](mailto:zdrife@liberty.edu)
 
+![Quarto](https://img.shields.io/badge/Quarto-39729E?style=flat-square&logo=quarto&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Zenodo](https://img.shields.io/badge/Zenodo-1682D4?style=flat-square&logo=zenodo&logoColor=white)
+
 <a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/research-dark.svg"><img src="assets/nav/research-light.svg" alt="Research" height="40"></picture></a>
 <a href="#outputs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/outputs-dark.svg"><img src="assets/nav/outputs-light.svg" alt="Outputs" height="40"></picture></a>
 <a href="#methods"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav/methods-dark.svg"><img src="assets/nav/methods-light.svg" alt="Methods" height="40"></picture></a>
@@ -154,22 +169,6 @@ study-repo/
 ├── results/        figures and tables
 └── ETHICS.md       data handling, limitations, scope
 ```
-
-</details>
-
-<details>
-<summary><b>Tools</b></summary>
-<br/>
-
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SPSS](https://img.shields.io/badge/SPSS-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-0066CC?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </details>
 

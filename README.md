@@ -106,7 +106,7 @@ Di Forti, M., Quattrone, D., Freeman, T. P., Tripoli, G., Gayer-Anderson, C., Qu
 
 Hjorthøj, C., Compton, W., Starzer, M., Nordholm, D., Einstein, E., Erlangsen, A., Nordentoft, M., Volkow, N. D., & Han, B. (2023). Association between cannabis use disorder and schizophrenia stronger in young males than in females. *Psychological Medicine*, *53*(15), 7322–7328. <https://doi.org/10.1017/S0033291723000880>
 
-Substance Abuse and Mental Health Services Administration. (2026). *Key substance use and mental health indicators in the United States: Results from the 2025 National Survey on Drug Use and Health* (HHS Publication No. PEP26-07-010, NSDUH Series H-61). <https://www.samhsa.gov/data/report/2025-nsduh-annual-national-report>
+Substance Abuse and Mental Health Services Administration. (2026). *Key substance use and mental health indicators in the United States: Results from the 2025 National Survey on Drug Use and Health* (HHS Publication No. PEP26-07-010, NSDUH Series H-61). Center for Behavioral Health Statistics and Quality, Substance Abuse and Mental Health Services Administration. <https://www.samhsa.gov/data/report/2025-nsduh-annual-national-report>
 
 > [!IMPORTANT]
 > These are observational findings. They show an association, not proof of causation. Attributable fractions assume causality, as both study teams state.
